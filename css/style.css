@@ -223,6 +223,7 @@ h1 span { display: block; padding-top: 3em; }
 .end figure { width: clamp(150px, 15vw, 300px); text-align: center; line-height: 1.6; }
 .end figcaption { margin-top: .8em; }
 .end figcaption b { display: block; font: 700 1.2em/1.5 var(--serif); }
+.end figcaption span { display: inline-block; }
 .end nav { display: grid; justify-items: start; }
 .end a:hover { color: var(--pink); }
 
